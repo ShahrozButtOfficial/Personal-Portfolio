@@ -7,7 +7,7 @@ export function Footer() {
         <p>
           © {new Date().getFullYear()} {site.fullName}
         </p>
-        <p>Built with Next.js, three.js and Framer Motion.</p>
+        <p></p>
       </div>
     </footer>
   )
